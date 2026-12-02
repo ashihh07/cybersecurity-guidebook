@@ -20,7 +20,7 @@ A beginner-to-job-ready cybersecurity guide that follows a 12-step roadmap. Ever
 | 8 | [Penetration Testing](08-penetration-testing) | Metasploit, Burp Suite, exploitation, post exploitation | Done |
 | 9 | [Network Analysis](09-network-analysis) | Wireshark, packet analysis, network traffic, IDS/IPS basics | Done |
 | 10 | [Cloud Security](10-cloud-security) | AWS and Azure basics, IAM, security groups, storage security, misconfigurations | Done |
-| 11 | Blue Team / SOC | SIEM (Splunk, Wazuh), log analysis, incident response, threat hunting | Planned |
+| 11 | [Blue Team / SOC](11-blue-team-soc) | SIEM (Splunk, Wazuh), log analysis, incident response, threat hunting | Done |
 | 12 | Advanced Topics | Malware analysis, digital forensics, threat intelligence, Red/Purple Team | Planned |
 
 ## How to use this repository
